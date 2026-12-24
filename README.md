@@ -13,7 +13,7 @@ pip install -e ".[torch,metrics]"
 
 - Download the datasets from official websites.
 
-- From Google drive: (we unified the formats of the above datasets). [Link]()
+- From Google drive: (we unified the formats of the above datasets).
 
 ## 🤝 Referencing and Citing 
 

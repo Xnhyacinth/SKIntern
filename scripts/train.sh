@@ -6,7 +6,7 @@ echo "GPU: ${gpus}"
 yaml_test=${3:-"0"}
 yaml=${4:-"0"}
 yaml_merge=${5:-"0"}
-export WANDB_API_KEY=4e6a6bf249cf37a7e9a124c83b13d00a8bb722dc
+# Set WANDB_API_KEY in the environment if Weights & Biases logging is enabled.
 
 
 if [ "$yaml" != "0" ];then
